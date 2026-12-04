@@ -1,7 +1,7 @@
 NAME = executable
 CXX = c++
 CXXFLAGS = -Wall -Werror -Wextra -std=c++98
-CPPFLAGS = -MMD
+CPPFLAGS = -MMD -MP
 INCLUDE = -I .
 
 SRC_ROOT = main 
@@ -20,7 +20,7 @@ $(NAME) : $(OBJ)
 	$(CXX) $(CXXFLAGS) $(INCLUDE) $(OBJ) -o $(NAME)
 
 %.o: %.cpp
-	$(CXX) $(CXXFLAGS) $(INCLUDE) -c $< -o $@
+	$(CXX) $(CXXFLAGS) $(CPPFLAGS) $(INCLUDE) -c $< -o $@
 
 clean :
 	rm -f $(OBJ)
@@ -31,4 +31,4 @@ fclean : clean
 
 re : fclean all
 
-.PHONY = all re clean fclean
+.PHONY: all re clean fclean

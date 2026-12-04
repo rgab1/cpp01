@@ -6,7 +6,7 @@
 /*   By: grivault <grivault@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/19 01:36:17 by grivault          #+#    #+#             */
-/*   Updated: 2026/11/19 03:36:46 by grivault         ###   ########.fr       */
+/*   Updated: 2026/12/04 04:49:11 by grivault         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ class	Weapon
 		std::string	_type;
 		Weapon();
 	public:
-		const std::string	&getType( void );
+		const std::string	&getType( void ) const;
 		void				setType( std::string type );
 
 		Weapon( std::string type);
